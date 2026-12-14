@@ -16,8 +16,6 @@ brew "actionlint"
 brew "ansible-lint"
 # Strip or convert ANSI codes into HTML, (La)Tex, RTF, or BBCode
 brew "ansifilter"
-# Perl compatible regular expressions library with a new API
-brew "pcre2"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
 # Programmable completion for Bash 4.2+
@@ -26,8 +24,12 @@ brew "bash-completion@2"
 brew "bat"
 # Bash scripts that integrate bat with various command-line tools
 brew "bat-extras"
+# Toolchain of the web
+brew "biome"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop", args: ["HEAD"]
+# Perl compatible regular expressions library with a new API
+brew "pcre2"
 # Versatile and fast Unicode/ASCII/ANSI graphics renderer
 brew "chafa", args: ["HEAD"]
 # Create and view interactive cheat sheets for *nix commands
@@ -84,8 +86,6 @@ brew "fzy", args: ["HEAD"]
 brew "gawk"
 # Bash completion for gem
 brew "gem-completion", args: ["HEAD"]
-# Interact with Google Gemini AI models from the command-line
-brew "gemini-cli"
 # GitHub command-line tool
 brew "gh"
 # Interpreter for PostScript and PDF
@@ -100,6 +100,8 @@ brew "git-extras", args: ["HEAD"]
 brew "git-filter-repo"
 # Git extension for versioning large files
 brew "git-lfs"
+# Audit git repos for secrets
+brew "gitleaks"
 # Data validation using Python type hints
 brew "pydantic"
 # Alternative to top/htop
@@ -346,6 +348,8 @@ brew "hashicorp/tap/vault", trusted: true
 brew "riodelphino/tap/macime"
 # Application launcher and productivity software
 cask "alfred"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # Chinese input method
 cask "baiduinput"
 # Compare files and folders
@@ -434,7 +438,6 @@ vscode "wowbox.code-debuger"
 cargo "cargo-cache"
 npm "@commitlint/cli"
 npm "@commitlint/config-conventional"
-npm "@pnp/cli-microsoft365"
 npm "@semantic-release/changelog"
 npm "@semantic-release/commit-analyzer"
 npm "@semantic-release/exec"
